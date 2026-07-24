@@ -1,0 +1,49 @@
+import Container from "@/components/ui/Container";
+import Button from "@/components/ui/Button";
+import Image from "next/image";
+
+function Hero() {
+  return (
+    <section className="min-h-screen flex items-center pt-16">
+      <Container>
+        <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+          <div>
+            <h1 className="text-5xl font-bold">
+              Guzmán Fajo
+            </h1>
+
+            <p className="mt-4 text-xl text-zinc-600">
+              Frontend Developer
+            </p>
+
+            <p className="mt-6 max-w-xl text-zinc-600 leading-8">
+              I build modern, responsive and user-friendly web applications
+              using React, Next.js and JavaScript. I'm continuously expanding
+              my skills through personal projects and enjoy creating clean,
+              user-focused interfaces.
+            </p>
+
+            <div className="mt-8">
+              <Button href="#projects">
+                View Projects
+              </Button>
+            </div>
+          </div>
+
+          <div className="flex justify-center">
+            <Image
+              src="/profile.png"
+              alt="Portrait of Guzmán Fajo"
+              width={280}
+              height={280}
+              className="rounded-full object-cover shadow-lg"
+              priority
+            />
+          </div>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+export default Hero;
