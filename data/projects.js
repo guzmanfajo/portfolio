@@ -5,8 +5,8 @@ const projects = [
         description: "A modern, responsive portfolio built with Next.js, React and Tailwind CSS to showcase my projects, skills and journey as a Frontend Developer.",
         technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS"],
         image: "/projects/portfolio.png",
-        demo: "#",
-        github: "#",
+        demo: "https://guzmanfajo.vercel.app/",
+        github: "https://github.com/guzmanfajo/portfolio",
     },
     {
         id: 2,
