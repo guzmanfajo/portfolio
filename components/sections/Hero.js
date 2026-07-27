@@ -8,16 +8,16 @@ function Hero() {
     <section className="min-h-screen flex items-center pt-16">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-12">
-          <div>
-            <h1 className="text-5xl font-bold">
+          <div className="text-center md:text-left">
+            <h1 className="mt-5 text-4xl font-bold sm:mt-0 sm:text-5xl">
               Guzmán Fajo
             </h1>
 
-            <p className="mt-4 text-xl text-zinc-600">
+            <p className="mt-4 text-lg text-zinc-600 sm:text-xl">
               Frontend Developer
             </p>
 
-            <p className="mt-6 max-w-xl text-zinc-600 leading-8">
+            <p className="mx-auto mt-6 max-w-xl leading-8 text-zinc-600 md:mx-0">
               I build modern, responsive and user-friendly web applications
               using React, Next.js and JavaScript. I'm continuously expanding
               my skills through personal projects and enjoy creating clean,
@@ -29,7 +29,7 @@ function Hero() {
                 View Projects
               </Button>
 
-              <div className="mt-8 flex items-center gap-6">
+              <div className="mt-8 flex justify-center gap-6 md:justify-start">
                 <a
                   href="https://github.com/guzmanfajo"
                   target="_blank"

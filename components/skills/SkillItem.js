@@ -12,8 +12,6 @@ import {
   SiTailwindcss,
 } from "react-icons/si";
 
-import { VscVscode } from "react-icons/vsc";
-
 const icons = {
   html: FaHtml5,
   css: FaCss3Alt,
@@ -23,7 +21,6 @@ const icons = {
   tailwind: SiTailwindcss,
   git: FaGitAlt,
   github: FaGithub,
-  vscode: VscVscode,
 };
 
 const colors = {
@@ -35,14 +32,13 @@ const colors = {
   tailwind: "text-[#06B6D4]",
   git: "text-[#F05032]",
   github: "text-black",
-  vscode: "text-[#007ACC]",
 };
 
 function SkillItem({ skill }) {
   const Icon = icons[skill.icon];
 
   return (
-    <div className="group flex h-22 w-22 flex-col items-center justify-center rounded-lg border border-zinc-200 bg-zinc-50 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-zinc-900 hover:bg-white hover:shadow-lg">
+    <div className="group flex h-20 w-20 flex-col items-center justify-center rounded-lg border border-zinc-200 bg-zinc-50 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-zinc-900 hover:bg-white hover:shadow-lg">
         <Icon
         className={`h-8 w-8 ${colors[skill.icon]} transition-transform duration-300 group-hover:scale-110`}
         />

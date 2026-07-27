@@ -18,19 +18,19 @@ function Navbar() {
 
           <ul className="hidden md:flex items-center gap-8 text-sm font-medium">
             <li>
-              <a href="#about">About</a>
+              <a href="#about" className="transition-colors hover:text-zinc-900 text-zinc-600">About</a>
             </li>
 
             <li>
-              <a href="#skills">Skills</a>
+              <a href="#skills" className="transition-colors hover:text-zinc-900 text-zinc-600">Skills</a>
             </li>
 
             <li>
-              <a href="#projects">Projects</a>
+              <a href="#projects" className="transition-colors hover:text-zinc-900 text-zinc-600">Projects</a>
             </li>
 
             <li>
-              <a href="#contact">Contact</a>
+              <a href="#contact" className="transition-colors hover:text-zinc-900 text-zinc-600">Contact</a>
             </li>
           </ul>
 
@@ -48,19 +48,19 @@ function Navbar() {
           <div className="md:hidden border-t border-zinc-200 py-6">
             <ul className="flex flex-col gap-6 text-center">
               <li>
-                <a href="#about">About</a>
+                <a href="#about" onClick={() => setIsOpen(false)}>About</a>
               </li>
 
               <li>
-                <a href="#skills">Skills</a>
+                <a href="#skills" onClick={() => setIsOpen(false)}>Skills</a>
               </li>
 
               <li>
-                <a href="#projects">Projects</a>
+                <a href="#projects" onClick={() => setIsOpen(false)}>Projects</a>
               </li>
 
               <li>
-                <a href="#contact">Contact</a>
+                <a href="#contact" onClick={() => setIsOpen(false)}>Contact</a>
               </li>
             </ul>
           </div>

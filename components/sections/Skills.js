@@ -7,11 +7,11 @@ function Skills() {
   return (
     <section id="skills" className="py-24">
       <Container>
-        <SectionTitle subtitle="These are the technologies I'm currently working with and continuously improving through personal projects.">
+        <SectionTitle subtitle="These are the technologies and tools I'm currently working with and continuously improving through personal projects.">
           Skills
         </SectionTitle>
 
-        <div className="mt-20 grid gap-8 max-w-5xl mx-auto md:grid-cols-2">
+        <div className="mt-20">
           {skillCategories.map((category) => (
             <SkillCategory
               key={category.id}

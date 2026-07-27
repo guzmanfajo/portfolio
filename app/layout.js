@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Guzmán Fajo | Frontend Developer",
-  description: "Portfolio of Guzmán Fajo, Frontend Developer.",
+  description: "Frontend Developer specialized in React, Next.js and JavaScript. Explore my projects and skills.",
 };
 
 export default function RootLayout({ children }) {

@@ -1,7 +1,7 @@
 const skillCategories = [
   {
     id: 1,
-    title: "Frontend",
+    title: "Tech Stack",
     skills: [
       { name: "HTML", icon: "html" },
       { name: "CSS", icon: "css" },
@@ -9,15 +9,8 @@ const skillCategories = [
       { name: "React", icon: "react" },
       { name: "Next.js", icon: "nextjs" },
       { name: "Tailwind CSS", icon: "tailwind" },
-    ],
-  },
-  {
-    id: 2,
-    title: "Tools",
-    skills: [
       { name: "Git", icon: "git" },
       { name: "GitHub", icon: "github" },
-      { name: "VS Code", icon: "vscode" },
     ],
   },
 ];

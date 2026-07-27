@@ -6,7 +6,7 @@ function ContactItem({ icon, label, value, href }) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center justify-between rounded-xl border border-zinc-200 p-5 transition-all duration-300 hover:bg-zinc-50"
+      className="flex flex-col gap-3 rounded-xl border border-zinc-200 p-5 transition-all duration-300 hover:bg-zinc-50 sm:flex-row sm:items-center sm:justify-between"
     >
       <div className="flex items-center gap-3">
         {icon}
@@ -16,7 +16,7 @@ function ContactItem({ icon, label, value, href }) {
         </span>
       </div>
 
-      <span className="text-zinc-600">
+      <span className="break-all text-zinc-600">
         {value}
       </span>
     </a>
