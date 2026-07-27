@@ -4,6 +4,8 @@ function Button({
   variant = "primary",
   className = "",
 }) {
+  const isDisabled = !href;
+
   const isExternal =
     href.startsWith("http") || href.startsWith("mailto:");
 
@@ -15,8 +17,19 @@ function Button({
       "bg-zinc-900 text-white hover:bg-zinc-800 hover:-translate-y-0.5",
 
     secondary:
-      "border border-zinc-300 text-zinc-900 hover:bg-zinc-100",
+      "border border-zinc-300 bg-white text-zinc-900 hover:-translate-y-0.5 hover:bg-zinc-100",
   };
+
+  if (isDisabled) {
+    return (
+      <button
+        disabled
+        className={`${baseClasses} ${variants[variant]} ${className} cursor-not-allowed opacity-60`}
+      >
+        {children}
+      </button>
+    );
+  }
 
   return (
     <a

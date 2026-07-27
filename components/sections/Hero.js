@@ -1,3 +1,4 @@
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Image from "next/image";
@@ -27,6 +28,36 @@ function Hero() {
               <Button href="#projects">
                 View Projects
               </Button>
+
+              <div className="mt-8 flex items-center gap-6">
+                <a
+                  href="https://github.com/guzmanfajo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  className="text-2xl text-zinc-600 transition-colors hover:text-zinc-900"
+                >
+                  <FaGithub />
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/guzmanfajo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  className="text-2xl text-zinc-600 transition-colors hover:text-zinc-900"
+                >
+                  <FaLinkedin />
+                </a>
+
+                <a
+                  href="mailto:guzmanfajo@gmail.com"
+                  aria-label="Email"
+                  className="text-2xl text-zinc-600 transition-colors hover:text-zinc-900"
+                >
+                  <FaEnvelope />
+                </a>
+              </div>
             </div>
           </div>
 

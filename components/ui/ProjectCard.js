@@ -39,14 +39,18 @@ function ProjectCard({
           ))}
         </div>
 
-        <div className="mt-auto flex flex-wrap gap-4 pt-8">
-          <Button href={demo}>
+        <div className="mt-auto flex gap-4 pt-8">
+          <Button 
+            href={demo}
+            className="min-w-38"
+          >
             Live Demo
           </Button>
 
           <Button
             href={github}
             variant="secondary"
+            className="min-w-40"
           >
             Source Code
           </Button>

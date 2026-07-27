@@ -1,3 +1,4 @@
+import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Button from "@/components/ui/Button";
@@ -16,18 +17,21 @@ function Contact() {
 
         <div className="mx-auto mt-16 max-w-3xl space-y-4">
           <ContactItem
+            icon={<FaEnvelope />}
             label="Email"
             value="guzmanfajo@gmail.com"
             href="mailto:guzmanfajo@gmail.com"
           />
 
           <ContactItem
+            icon={<FaLinkedin />}
             label="LinkedIn"
             value="linkedin.com/in/guzmanfajo"
             href="https://linkedin.com/in/guzmanfajo"
           />
 
           <ContactItem
+            icon={<FaGithub />}
             label="GitHub"
             value="github.com/guzmanfajo"
             href="https://github.com/guzmanfajo"

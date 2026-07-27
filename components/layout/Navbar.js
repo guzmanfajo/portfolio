@@ -11,7 +11,7 @@ function Navbar() {
       <Container>
         <nav className="flex h-16 items-center justify-between">
           <a href="#" className="text-lg font-bold tracking-tight">
-            GF
+            Guzmán Fajo
           </a>
 
           {/* Desktop Menu */}
