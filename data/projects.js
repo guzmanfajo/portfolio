@@ -20,7 +20,7 @@ const projects = [
     {
         id: 3,
         title: "Historic Architecture",
-        description: "A responsive web application built with React, JavaScript and Tailwind CSS designed for an easy second-hand shopping experience.",
+        description: "A responsive website built with HTML, CSS and JavaScript featuring historic architecture in a modern, responsive and user-friendly interface.",
         technologies: ["HTML", "CSS", "JavaScript"],
         image: "/projects/historic-architecture.png",
         demo: "https://historic-architecture.vercel.app/",
