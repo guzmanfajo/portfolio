@@ -38,9 +38,9 @@ function SkillItem({ skill }) {
   const Icon = icons[skill.icon];
 
   return (
-    <div className="group flex h-20 w-20 flex-col items-center justify-center rounded-lg border border-zinc-200 bg-zinc-50 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-zinc-900 hover:bg-white hover:shadow-lg">
+    <div className="group flex h-22 w-22 flex-col items-center justify-center rounded-lg border border-zinc-200 bg-zinc-50 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-zinc-900 hover:bg-white hover:shadow-lg">
         <Icon
-        className={`h-8 w-8 ${colors[skill.icon]} transition-transform duration-300 group-hover:scale-110`}
+        className={`h-8.5 w-8.5 ${colors[skill.icon]} transition-transform duration-300 group-hover:scale-110`}
         />
 
         <span className="mt-2 text-center text-xs font-medium text-zinc-700">

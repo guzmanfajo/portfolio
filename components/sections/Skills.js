@@ -1,7 +1,7 @@
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
-import SkillCategory from "@/components/skills/SkillCategory";
-import skillCategories from "@/data/skills";
+import SkillItem from "@/components/skills/SkillItem";
+import skills from "@/data/skills";
 
 function Skills() {
   return (
@@ -11,12 +11,11 @@ function Skills() {
           Skills
         </SectionTitle>
 
-        <div className="mt-20">
-          {skillCategories.map((category) => (
-            <SkillCategory
-              key={category.id}
-              title={category.title}
-              skills={category.skills}
+        <div className="mt-16 mx-auto grid w-fit grid-cols-2 gap-6 sm:grid-cols-4">
+          {skills.map((skill) => (
+            <SkillItem
+              key={skill.name}
+              skill={skill}
             />
           ))}
         </div>
