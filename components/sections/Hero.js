@@ -71,10 +71,9 @@ function Hero() {
                 rounded-full
                 object-cover
                 shadow-lg
-                transition-all
+                transition-transform
                 duration-300
                 hover:scale-105
-                hover:shadow-2xl
                 "
               priority
             />
