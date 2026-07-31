@@ -17,10 +17,10 @@ function Contact() {
 
         <div className="mx-auto mt-16 max-w-3xl space-y-4">
           <ContactItem
-            icon={<FaEnvelope />}
-            label="Email"
-            value="guzmanfajo@gmail.com"
-            href="mailto:guzmanfajo@gmail.com"
+            icon={<FaGithub />}
+            label="GitHub"
+            value="github.com/guzmanfajo"
+            href="https://github.com/guzmanfajo"
           />
 
           <ContactItem
@@ -31,10 +31,10 @@ function Contact() {
           />
 
           <ContactItem
-            icon={<FaGithub />}
-            label="GitHub"
-            value="github.com/guzmanfajo"
-            href="https://github.com/guzmanfajo"
+            icon={<FaEnvelope />}
+            label="Email"
+            value="guzmanfajo@gmail.com"
+            href="mailto:guzmanfajo@gmail.com"
           />
         </div>
 

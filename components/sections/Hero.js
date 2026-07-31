@@ -67,7 +67,15 @@ function Hero() {
               alt="Portrait of Guzmán Fajo"
               width={280}
               height={280}
-              className="rounded-full object-cover shadow-lg"
+              className="
+                rounded-full
+                object-cover
+                shadow-lg
+                transition-all
+                duration-300
+                hover:scale-105
+                hover:shadow-2xl
+                "
               priority
             />
           </div>

@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import Container from "@/components/ui/Container";
 
 function Footer() {
@@ -31,6 +31,14 @@ function Footer() {
               aria-label="LinkedIn"
             >
               <FaLinkedin size={20} />
+            </a>
+
+            <a
+              href="mailto:guzmanfajo@gmail.com"
+              className="transition-colors hover:text-zinc-900"
+              aria-label="Email"
+            >
+              <FaEnvelope size={20} />
             </a>
           </div>
         </div>
