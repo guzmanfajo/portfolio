@@ -10,8 +10,6 @@ function Footer() {
             © {new Date().getFullYear()} Guzmán Fajo. All rights reserved.
           </p>
 
-          <p>Built with Next.js, React & Tailwind CSS</p>
-
           <div className="flex items-center gap-5">
             <a
               href="https://github.com/guzmanfajo"
