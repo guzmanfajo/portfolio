@@ -32,7 +32,7 @@ const projects = [
         title: "Habit Tracker",
         description:
         "A habit tracking web application currently in development. It will help users build consistent routines through daily and weekly habits, task management, progress statistics and interactive charts.",
-        technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS",],
+        technologies: ["React", "JavaScript", "Tailwind CSS"],
         image: "/projects/habit-tracker.png",
         demo: "",
         github: "",
