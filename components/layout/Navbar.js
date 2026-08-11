@@ -18,11 +18,11 @@ function Navbar() {
 
           <ul className="hidden md:flex items-center gap-8 text-sm font-medium">
             <li>
-              <a href="#about" className="transition-colors hover:text-zinc-900 text-zinc-600">About</a>
+              <a href="#" className="transition-colors hover:text-zinc-900 text-zinc-600">Home</a>
             </li>
 
             <li>
-              <a href="#skills" className="transition-colors hover:text-zinc-900 text-zinc-600">Skills</a>
+              <a href="#about" className="transition-colors hover:text-zinc-900 text-zinc-600">About</a>
             </li>
 
             <li>
@@ -48,11 +48,11 @@ function Navbar() {
           <div className="md:hidden border-t border-zinc-200 py-6">
             <ul className="flex flex-col gap-6 text-center">
               <li>
-                <a href="#about" onClick={() => setIsOpen(false)}>About</a>
+                <a href="#" onClick={() => setIsOpen(false)}>Home</a>
               </li>
 
               <li>
-                <a href="#skills" onClick={() => setIsOpen(false)}>Skills</a>
+                <a href="#about" onClick={() => setIsOpen(false)}>About</a>
               </li>
 
               <li>
