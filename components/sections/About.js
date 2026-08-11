@@ -11,7 +11,7 @@ function About() {
           About Me
         </SectionTitle>
 
-        <div className="mx-auto mt-6 max-w-4xl text-center">
+        <div className="mx-auto mt-6 max-w-2xl text-center">
           <p className="leading-8 text-zinc-600">
             I'm a Frontend Developer focused on building modern, responsive, and
             accessible web experiences. I enjoy turning ideas into clean and intuitive
