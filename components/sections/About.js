@@ -36,7 +36,7 @@ function About() {
             <span className="hidden h-px w-12 bg-zinc-300 sm:block" />
           </div>
 
-          <div className="mx-auto grid w-fit grid-cols-2 gap-5 sm:grid-cols-4">
+          <div className="mx-auto grid w-fit grid-cols-2 gap-5 sm:grid-cols-5">
             {skills.map((skill) => (
               <SkillItem
                 key={skill.name}

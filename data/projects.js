@@ -29,7 +29,7 @@ const projects = [
     {
         id: 4,
         featured: true,
-        title: "Habit Tracker",
+        title: "Habits",
         description:
         "A habit tracking web application currently in development. It will help users build consistent routines through daily and weekly habits, task management, progress statistics and interactive charts.",
         technologies: ["React", "TypeScript", "Tailwind CSS"],
