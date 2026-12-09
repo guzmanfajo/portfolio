@@ -11,7 +11,7 @@ const projects = [
     {
         id: 2,
         title: "Second Hand",
-        description: "A responsive web application built with React, JavaScript and Tailwind CSS designed for an easy second-hand shopping experience.",
+        description: "An e-commerce platform built with React, JavaScript and Tailwind CSS, designed to provide a simple and intuitive second-hand shopping experience.",
         technologies: ["React", "JavaScript", "Tailwind CSS"],
         image: "/projects/second-hand.png",
         demo: "https://second-hand-umber.vercel.app/",
@@ -20,7 +20,7 @@ const projects = [
     {
         id: 3,
         title: "Historic Architecture",
-        description: "A responsive website built with HTML, CSS and JavaScript featuring historic architecture in a modern, responsive and user-friendly interface.",
+        description: "A photography archive featuring original images of historic buildings, presented through a clean, modern and responsive interface built with HTML, CSS and JavaScript.",
         technologies: ["HTML", "CSS", "JavaScript"],
         image: "/projects/historic-architecture.png",
         demo: "https://historic-architecture.vercel.app/",
@@ -29,11 +29,11 @@ const projects = [
     {
         id: 4,
         featured: true,
-        title: "Habits",
+        title: "Handbook",
         description:
-        "A habit tracking web application currently in development. It will help users build consistent routines through daily and weekly habits, task management, progress statistics and interactive charts.",
-        technologies: ["React", "TypeScript", "Tailwind CSS"],
-        image: "/projects/habit-tracker.png",
+        "A personal documentation website currently in development. It will showcase organized articles and guides covering web development technologies and software engineering topics.",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        image: "/projects/handbook.png",
         demo: "",
         github: "",
     },
