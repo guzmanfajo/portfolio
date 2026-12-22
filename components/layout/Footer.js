@@ -13,6 +13,7 @@ function Footer() {
           <div className="flex items-center gap-5">
             <a
               href="https://github.com/guzmanfajo"
+              title="GitHub"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-zinc-900"
@@ -23,6 +24,7 @@ function Footer() {
 
             <a
               href="https://www.linkedin.com/in/guzmanfajo"
+              title="LinkedIn"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-zinc-900"
@@ -33,6 +35,7 @@ function Footer() {
 
             <a
               href="mailto:guzmanfajo@gmail.com"
+              title="Email"
               className="transition-colors hover:text-zinc-900"
               aria-label="Email"
             >

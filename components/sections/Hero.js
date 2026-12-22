@@ -32,6 +32,7 @@ function Hero() {
               <div className="mt-8 flex justify-center gap-6 md:justify-start">
                 <a
                   href="https://github.com/guzmanfajo"
+                  title="GitHub"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
@@ -42,6 +43,7 @@ function Hero() {
 
                 <a
                   href="https://www.linkedin.com/in/guzmanfajo"
+                  title="LinkedIn"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
@@ -52,6 +54,7 @@ function Hero() {
 
                 <a
                   href="mailto:guzmanfajo@gmail.com"
+                  title="Email"
                   aria-label="Email"
                   className="text-2xl text-zinc-600 transition-colors hover:text-zinc-900"
                 >
