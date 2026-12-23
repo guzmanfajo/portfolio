@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaEnvelope, FaFileAlt } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Image from "next/image";
@@ -25,9 +25,20 @@ function Hero() {
             </p>
 
             <div className="mt-8">
-              <Button href="#projects">
-                View Projects
-              </Button>
+              <div className="flex justify-center gap-4 md:justify-start">
+                <Button href="#projects" className="w-32">
+                  Projects
+                </Button>
+
+                <Button
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-32"
+                >
+                  Resume
+                </Button>
+              </div>
 
               <div className="mt-8 flex justify-center gap-6 md:justify-start">
                 <a
@@ -65,34 +76,21 @@ function Hero() {
           </div>
 
           <div className="flex justify-center mt-6">
-            <div className="flex flex-col items-end">
-              <Image
-                src="/profile.png"
-                alt="Portrait of Guzmán Fajo"
-                width={280}
-                height={280}
-                className="
-                  rounded-full
-                  object-cover
-                  shadow-lg
-                  transition-transform
-                  duration-300
-                  hover:scale-105
-                "
-                priority
-              />
-
-              <a
-                href="/resume.pdf"
-                title="Resume"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Resume"
-                className="text-[23px] text-zinc-600 transition-colors hover:text-zinc-900"
-              >
-                <FaFileAlt />
-              </a>
-            </div>
+            <Image
+              src="/profile.png"
+              alt="Portrait of Guzmán Fajo"
+              width={280}
+              height={280}
+              className="
+                rounded-full
+                object-cover
+                shadow-lg
+                transition-transform
+                duration-300
+                hover:scale-105
+              "
+              priority
+            />
           </div>
         </div>
       </Container>

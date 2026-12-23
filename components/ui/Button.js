@@ -3,11 +3,13 @@ function Button({
   children,
   variant = "primary",
   className = "",
+  target,
+  rel,
 }) {
   const isDisabled = !href;
 
   const isExternal =
-    href.startsWith("http") || href.startsWith("mailto:");
+    href?.startsWith("http") || href?.startsWith("mailto:");
 
   const baseClasses =
     "inline-flex items-center justify-center rounded-lg px-6 py-3 font-medium transition-all duration-300";
@@ -34,8 +36,8 @@ function Button({
   return (
     <a
       href={href}
-      target={isExternal ? "_blank" : undefined}
-      rel={isExternal ? "noopener noreferrer" : undefined}
+      target={target || (isExternal ? "_blank" : undefined)}
+      rel={rel || (isExternal ? "noopener noreferrer" : undefined)}
       className={`${baseClasses} ${variants[variant]} ${className}`}
     >
       {children}
