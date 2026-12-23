@@ -35,7 +35,7 @@ const projects = [
         technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
         image: "/projects/handbook.png",
         demo: "",
-        github: "https://github.com/guzmanfajo/handbook",
+        github: "",
     },
 ];
 
