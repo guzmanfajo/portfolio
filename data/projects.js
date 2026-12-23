@@ -12,7 +12,7 @@ const projects = [
         id: 2,
         title: "Second Hand",
         description: "An e-commerce platform built with React, JavaScript and Tailwind CSS, designed to provide a simple and intuitive second-hand shopping experience.",
-        technologies: ["React", "JavaScript", "Tailwind CSS"],
+        technologies: ["React", "JavaScript", "Tailwind CSS", "API"],
         image: "/projects/second-hand.png",
         demo: "https://second-hand-umber.vercel.app/",
         github: "https://github.com/guzmanfajo/second-hand",
