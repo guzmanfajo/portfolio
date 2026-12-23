@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaFileAlt } from "react-icons/fa";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Image from "next/image";
@@ -64,22 +64,35 @@ function Hero() {
             </div>
           </div>
 
-          <div className="flex justify-center">
-            <Image
-              src="/profile.png"
-              alt="Portrait of Guzmán Fajo"
-              width={280}
-              height={280}
-              className="
-                rounded-full
-                object-cover
-                shadow-lg
-                transition-transform
-                duration-300
-                hover:scale-105
+          <div className="flex justify-center mt-6">
+            <div className="flex flex-col items-end">
+              <Image
+                src="/profile.png"
+                alt="Portrait of Guzmán Fajo"
+                width={280}
+                height={280}
+                className="
+                  rounded-full
+                  object-cover
+                  shadow-lg
+                  transition-transform
+                  duration-300
+                  hover:scale-105
                 "
-              priority
-            />
+                priority
+              />
+
+              <a
+                href="/resume.pdf"
+                title="Resume"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Resume"
+                className="text-[24px] text-zinc-600 transition-colors hover:text-zinc-900"
+              >
+                <FaFileAlt />
+              </a>
+            </div>
           </div>
         </div>
       </Container>
