@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section className="min-h-screen flex items-center pt-16">
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-12 md:translate-x-8">
           <div className="text-center md:text-left">
             <h1 className="mt-5 text-4xl font-bold sm:mt-0 sm:text-5xl">
               Guzmán Fajo
@@ -88,7 +88,7 @@ function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Resume"
-                className="text-[24px] text-zinc-600 transition-colors hover:text-zinc-900"
+                className="text-[23px] text-zinc-600 transition-colors hover:text-zinc-900"
               >
                 <FaFileAlt />
               </a>
