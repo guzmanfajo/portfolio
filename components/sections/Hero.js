@@ -24,23 +24,8 @@ function Hero() {
               user-focused interfaces.
             </p>
 
-            <div className="mt-8">
-              <div className="flex justify-center gap-4 md:justify-start">
-                <Button href="#projects" className="w-32">
-                  Projects
-                </Button>
-
-                <Button
-                  href="/resume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-32"
-                >
-                  Resume
-                </Button>
-              </div>
-
-              <div className="mt-8 flex justify-center gap-6 md:justify-start">
+            <div className="mt-5">
+              <div className="flex justify-center gap-6 md:justify-start">
                 <a
                   href="https://github.com/guzmanfajo"
                   title="GitHub"
@@ -71,6 +56,21 @@ function Hero() {
                 >
                   <FaEnvelope />
                 </a>
+              </div>
+
+              <div className="mt-6 flex justify-center gap-4 md:justify-start">
+                <Button href="#projects" className="w-32">
+                  Projects
+                </Button>
+
+                <Button
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-32"
+                >
+                  Resume
+                </Button>
               </div>
             </div>
           </div>
