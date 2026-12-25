@@ -58,7 +58,7 @@ function Hero() {
                 </a>
               </div>
 
-              <div className="mt-6 flex justify-center gap-4 md:justify-start">
+              <div className="mt-6.5 flex justify-center gap-4 md:justify-start">
                 <Button href="#projects" className="w-32">
                   Projects
                 </Button>
