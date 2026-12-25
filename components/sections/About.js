@@ -30,7 +30,7 @@ function About() {
             <span className="hidden h-px w-12 bg-zinc-300 sm:block" />
 
             <h3 className="text-center text-xl font-semibold">
-              Technologies & Tools
+              Technologies
             </h3>
 
             <span className="hidden h-px w-12 bg-zinc-300 sm:block" />
