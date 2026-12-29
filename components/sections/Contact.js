@@ -1,4 +1,9 @@
-import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+import {
+  FaEnvelope,
+  FaGithub,
+  FaLinkedin,
+  FaArrowUp,
+} from "react-icons/fa";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Button from "@/components/ui/Button";
@@ -6,7 +11,7 @@ import ContactItem from "@/components/ui/ContactItem";
 
 function Contact() {
   return (
-    <section id="contact" className="py-24">
+    <section id="contact" className="relative py-24">
       <Container>
         <SectionTitle>Contact</SectionTitle>
 
@@ -26,7 +31,7 @@ function Contact() {
           <ContactItem
             icon={<FaLinkedin />}
             label="LinkedIn"
-            value="linkedin.com/in/guzmanfajo"
+            value="linkedin.com/guzmanfajo"
             href="https://linkedin.com/in/guzmanfajo"
           />
 
@@ -44,6 +49,35 @@ function Contact() {
           </Button>
         </div>
       </Container>
+
+      {/* Back to Top */}
+
+      <a
+        href="#home"
+        aria-label="Back to top"
+        className="
+          hidden
+          md:flex
+          absolute
+          bottom-8
+          right-6
+          md:right-10
+          group
+          items-center
+          gap-3
+          text-xs
+          font-medium
+          tracking-widest
+          text-zinc-400
+          transition-colors
+          duration-300
+          hover:text-zinc-900
+        "
+      >
+        BACK TO TOP
+
+        <FaArrowUp className="text-sm transition-transform duration-300 group-hover:-translate-y-1" />
+      </a>
     </section>
   );
 }

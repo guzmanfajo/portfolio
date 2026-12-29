@@ -3,14 +3,23 @@ import Container from "@/components/ui/Container";
 
 function Footer() {
   return (
-    <footer className="border-t border-zinc-200 py-8">
+    <footer className="border-t border-zinc-200 py-7">
       <Container>
-        <div className="flex flex-col items-center justify-between gap-4 text-center text-sm text-zinc-600 md:flex-row">
-          <p>
-            © {new Date().getFullYear()} Guzmán Fajo. All rights reserved.
-          </p>
+        <div className="flex flex-col items-center justify-between text-center text-sm text-zinc-600 md:flex-row">
+          <div className="flex flex-col items-center gap-2 md:flex-row md:gap-6">
+            <a
+              href="#home"
+              className="text-lg font-bold tracking-tight text-zinc-900"
+            >
+              Guzmán Fajo
+            </a>
 
-          <div className="flex items-center gap-5">
+            <p>
+              © {new Date().getFullYear()} All rights reserved.
+            </p>
+          </div>
+
+          <div className="flex items-center mt-4 gap-5 md:mt-0">
             <a
               href="https://github.com/guzmanfajo"
               title="GitHub"

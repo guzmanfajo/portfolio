@@ -5,7 +5,7 @@ import Image from "next/image";
 
 function Hero() {
   return (
-    <section className="min-h-screen flex items-center pt-16">
+    <section id="home" className="relative min-h-screen flex items-center pt-16 pb-24">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-12 md:translate-x-8">
           <div className="text-center md:text-left">
