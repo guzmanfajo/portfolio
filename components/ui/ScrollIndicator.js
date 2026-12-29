@@ -23,6 +23,9 @@ function ScrollIndicator({ href }) {
         transition-colors
         duration-300
         hover:text-zinc-900
+        before:absolute
+        before:-inset-3
+        before:content-['']
       "
     >
       <span>SCROLL DOWN</span>

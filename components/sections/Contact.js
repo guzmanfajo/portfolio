@@ -72,6 +72,9 @@ function Contact() {
           transition-colors
           duration-300
           hover:text-zinc-900
+          before:absolute
+          before:-inset-3
+          before:content-['']
         "
       >
         BACK TO TOP
