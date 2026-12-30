@@ -1,9 +1,4 @@
-import {
-  FaEnvelope,
-  FaGithub,
-  FaLinkedin,
-  FaArrowUp,
-} from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
 import Container from "@/components/ui/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Button from "@/components/ui/Button";
@@ -49,38 +44,6 @@ function Contact() {
           </Button>
         </div>
       </Container>
-
-      {/* Back to Top */}
-
-      <a
-        href="#home"
-        aria-label="Back to top"
-        className="
-          hidden
-          md:flex
-          absolute
-          bottom-8
-          right-6
-          md:right-10
-          group
-          items-center
-          gap-3
-          text-xs
-          font-medium
-          tracking-widest
-          text-zinc-400
-          transition-colors
-          duration-300
-          hover:text-zinc-900
-          before:absolute
-          before:-inset-3
-          before:content-['']
-        "
-      >
-        BACK TO TOP
-
-        <FaArrowUp className="text-sm transition-transform duration-300 group-hover:-translate-y-1" />
-      </a>
     </section>
   );
 }
